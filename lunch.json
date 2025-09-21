@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Gujarati Thali",
+    "region": "Gujarat",
+    "is_vegetarian": true,
+    "description": "A diverse platter known for its balance of sweet, salty, and spicy flavors. It includes dishes like roti, dal, sabzi, kadhi, and a variety of farsan and pickles.",
+    "key_dishes": ["Dal Dhokli", "Undhiyu", "Khandvi", "Thepla", "Basundi"],
+    "common_accompaniments": ["Chutney", "Athanu (pickle)", "Papad", "Chaas (buttermilk)"],
+    "meal_type": "Full meal",
+    "tastes": ["Sweet", "Salty", "Spicy", "Sour"],
+    "preparation_style": "Home-style, with a focus on fresh vegetables and lentils.",
+    "is_gluten_free": false
+  },
+  {
+    "name": "Rajasthani Thali",
+    "region": "Rajasthan",
+    "is_vegetarian": true,
+    "description": "Known for its rich and spicy flavors, this thali is a culinary experience. It features dishes suited for the arid climate, with a lot of use of ghee and dried lentils.",
+    "key_dishes": ["Dal Baati Churma", "Gatte ki Sabzi", "Ker Sangri", "Panchmel Dal", "Mirchi Vada"],
+    "common_accompaniments": ["Ghee", "Lassi", "Chutney", "Jal-Jeera"],
+    "meal_type": "Full meal",
+    "tastes": ["Spicy", "Rich", "Slightly sweet"],
+    "preparation_style": "Traditionally cooked in ghee with a focus on preserving food for longer periods.",
+    "is_gluten_free": false
+  },
+  {
+    "name": "South Indian Thali",
+    "region": "South India (Tamil Nadu/Karnataka)",
+    "is_vegetarian": true,
+    "description": "A well-balanced meal served on a banana leaf, showcasing the staple ingredients of rice and lentils. The dishes are typically light and feature a lot of coconut and spices.",
+    "key_dishes": ["Sambar", "Rasam", "Poriyal (stir-fried vegetable)", "Kootu", "Papadum", "Payasam"],
+    "common_accompaniments": ["Curd", "Pickle", "Ghee", "Vada"],
+    "meal_type": "Full meal",
+    "tastes": ["Savory", "Spicy", "Sour"],
+    "preparation_style": "Steamed, stir-fried, and cooked in a light and flavorful way.",
+    "is_gluten_free": true
+  },
+  {
+    "name": "Punjabi Thali",
+    "region": "Punjab",
+    "is_vegetarian": false,
+    "description": "A hearty and robust meal known for its generous use of butter, cream, and paneer. It's a rich and flavorful platter that can be enjoyed with a wide range of breads.",
+    "key_dishes": ["Butter Chicken", "Dal Makhani", "Shahi Paneer", "Sarson Ka Saag", "Makki Di Roti", "Lassi"],
+    "common_accompaniments": ["Tandoori Roti", "Naan", "Pickle", "Salad"],
+    "meal_type": "Full meal",
+    "tastes": ["Rich", "Creamy", "Spicy"],
+    "preparation_style": "Traditionally cooked in a tandoor (clay oven) and slow-cooked for rich flavors.",
+    "is_gluten_free": false
+  },
+  {
+    "name": "Maharashtrian Thali",
+    "region": "Maharashtra",
+    "is_vegetarian": false,
+    "description": "A diverse thali that combines coastal and inland cuisines. It's known for its use of peanuts, coconut, and spicy masalas.",
+    "key_dishes": ["Puran Poli", "Vada Pav", "Misal Pav", "Pav Bhaji", "Kolhapuri Thali"],
+    "common_accompaniments": ["Sol Kadhi", "Thecha (spicy garlic chutney)", "Jowar Bhakri", "Chapati"],
+    "meal_type": "Full meal",
+    "tastes": ["Spicy", "Savory", "Sweet"],
+    "preparation_style": "A mix of cooking methods, from deep-frying to stir-frying.",
+    "is_gluten_free": false
+  },
+  {
+    "name": "Bengali Thali",
+    "region": "West Bengal",
+    "is_vegetarian": false,
+    "description": "A thali with a focus on fish, rice, and mustard oil. It features a range of sweet and sour dishes, with a lot of emphasis on the balance of flavors.",
+    "key_dishes": ["Machher Jhol (fish curry)", "Shukto (mixed vegetable dish)", "Aloo Posto", "Kosha Mangsho (mutton curry)", "Misti Doi"],
+    "common_accompaniments": ["Steamed Rice", "Bhaja (fried items)", "Luchi", "Chutney"],
+    "meal_type": "Full meal",
+    "tastes": ["Sweet", "Spicy", "Slightly bitter"],
+    "preparation_style": "Slow-cooked curries with a lot of fresh ingredients.",
+    "is_gluten_free": true
+  },
+  {
+    "name": "Kashmiri Wazwan Thali",
+    "region": "Kashmir",
+    "is_vegetarian": false,
+    "description": "A grand, multi-course feast from Kashmir. It is a celebratory meal that focuses on meat-based dishes, especially lamb.",
+    "key_dishes": ["Rogan Josh", "Gustaba", "Rishta", "Yakhni", "Tabak Maaz"],
+    "common_accompaniments": ["Steamed Rice", "Lavasa (bread)", "Various chutneys"],
+    "meal_type": "Multi-course feast",
+    "tastes": ["Rich", "Aromatic", "Mildly spicy"],
+    "preparation_style": "Slow-cooked, with a lot of use of saffron, fennel, and other aromatic spices.",
+    "is_gluten_free": true
+  },
+  {
+    "name": "Kerala Thali",
+    "region": "Kerala",
+    "is_vegetarian": false,
+    "description": "A thali from the southern state of Kerala, featuring coconut in almost all its dishes. The meal is typically served on a banana leaf and is known for its light and fresh flavors.",
+    "key_dishes": ["Avial", "Parippu Curry", "Thoran", "Mezhukkupuratti", "Sadhya (a grand feast)"],
+    "common_accompaniments": ["Papadum", "Kerala Matta Rice", "Sambar", "Rasam", "Payasam"],
+    "meal_type": "Full meal",
+    "tastes": ["Mild", "Slightly sweet", "Coconut-y"],
+    "preparation_style": "Cooking with fresh coconut milk and oil.",
+    "is_gluten_free": true
+  },
+  {
+    "name": "Andhra Thali",
+    "region": "Andhra Pradesh",
+    "is_vegetarian": false,
+    "description": "A spicy and fiery thali from Andhra Pradesh, known for its liberal use of chili powder. The dishes are packed with flavor and heat.",
+    "key_dishes": ["Gongura Pachadi (sorrel leaf chutney)", "Pappu (dal)", "Royyala Iguru (prawn curry)", "Kodi Kura (chicken curry)"],
+    "common_accompaniments": ["Sambar", "Rasam", "Plain Rice", "Ghee", "Pickle"],
+    "meal_type": "Full meal",
+    "tastes": ["Spicy", "Hot", "Tangy"],
+    "preparation_style": "Heavy use of red chili and tamarind.",
+    "is_gluten_free": true
+  },
+  {
+    "name": "Odia Thali",
+    "region": "Odisha",
+    "is_vegetarian": false,
+    "description": "A wholesome thali from Odisha, known for its light and simple flavors. It features a lot of vegetarian and seafood dishes, with minimal use of oil and spices.",
+    "key_dishes": ["Dalma (lentil with vegetables)", "Santula (mixed vegetable curry)", "Chhena Poda (sweet cheese dish)", "Maccha Besara (fish curry)"],
+    "common_accompaniments": ["Rice", "Pakhala (fermented rice)", "Achar (pickle)", "Saaga (leafy greens)"],
+    "meal_type": "Full meal",
+    "tastes": ["Mild", "Savory", "Sweet"],
+    "preparation_style": "Simple cooking with a focus on fresh and healthy ingredients.",
+    "is_gluten_free": true
+  }
+]

@@ -1,0 +1,849 @@
+[
+    {
+        "id": 1,
+        "category": "HTML",
+        "question": "What does HTML stand for?",
+        "options": ["Hyper Text Markup Language", "Home Tool Markup Language", "Hyperlinks and Text Markup Language", "Hyper Tool Multi Language"],
+        "answer": "Hyper Text Markup Language"
+    },
+    {
+        "id": 2,
+        "category": "CSS",
+        "question": "Which language is used for styling web pages?",
+        "options": ["HTML", "JQuery", "CSS", "XML"],
+        "answer": "CSS"
+    },
+    {
+        "id": 3,
+        "category": "JavaScript",
+        "question": "Which is not a JavaScript Framework?",
+        "options": ["Python Script", "JQuery", "Django", "NodeJS"],
+        "answer": "Django"
+    },
+    {
+        "id": 4,
+        "category": "Backend",
+        "question": "Which is used for Connect To Database?",
+        "options": ["PHP", "HTML", "JS", "All"],
+        "answer": "PHP"
+    },
+    {
+        "id": 5,
+        "category": "Backend",
+        "question": "Which of the following is a backend language?",
+        "options": ["PHP", "HTML", "CSS", "XML"],
+        "answer": "PHP"
+    },
+    {
+        "id": 6,
+        "category": "CSS",
+        "question": "What does CSS stand for?",
+        "options": ["Cascading Style Sheets", "Colorful Style Sheets", "Computer Style Sheets", "Creative Style Sheets"],
+        "answer": "Cascading Style Sheets"
+    },
+    {
+        "id": 7,
+        "category": "JavaScript",
+        "question": "Inside which HTML element do we put the JavaScript?",
+        "options": ["<js>", "<javascript>", "<script>", "<scripting>"],
+        "answer": "<script>"
+    },
+    {
+        "id": 8,
+        "category": "HTML",
+        "question": "Which HTML attribute is used to define inline styles?",
+        "options": ["class", "style", "font", "styles"],
+        "answer": "style"
+    },
+    {
+        "id": 9,
+        "category": "CSS",
+        "question": "Which property is used to change the background color?",
+        "options": ["color", "bgcolor", "background-color", "background"],
+        "answer": "background-color"
+    },
+    {
+        "id": 10,
+        "category": "HTML",
+        "question": "Which HTML tag is used to display a picture on a webpage?",
+        "options": ["<img>", "<picture>", "<photo>", "<image>"],
+        "answer": "<img>"
+    },
+    {
+        "id": 11,
+        "category": "JavaScript",
+        "question": "Which symbol is used for comments in JavaScript?",
+        "options": ["//", "<!-- -->", "#", "/* */"],
+        "answer": "//"
+    },
+    {
+        "id": 12,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define an internal style sheet?",
+        "options": ["<style>", "<css>", "<script>", "<link>"],
+        "answer": "<style>"
+    },
+    {
+        "id": 13,
+        "category": "JavaScript",
+        "question": "How do you write 'Hello World' in an alert box?",
+        "options": ["msg('Hello World');", "alertBox('Hello World');", "alert('Hello World');", "msgBox('Hello World');"],
+        "answer": "alert('Hello World');"
+    },
+    {
+        "id": 14,
+        "category": "HTML",
+        "question": "Which HTML tag is used to make text bold?",
+        "options": ["<b>", "<bold>", "<strong>", "<em>"],
+        "answer": "<b>"
+    },
+    {
+        "id": 15,
+        "category": "HTML",
+        "question": "Which HTML tag is used to create a hyperlink?",
+        "options": ["<a>", "<link>", "<href>", "<hyperlink>"],
+        "answer": "<a>"
+    },
+    {
+        "id": 16,
+        "category": "JavaScript",
+        "question": "Which of the following is not a valid variable name in JavaScript?",
+        "options": ["_name", "2name", "name2", "$name"],
+        "answer": "2name"
+    },
+    {
+        "id": 17,
+        "category": "JavaScript",
+        "question": "Which method is used to round a number to the nearest integer in JavaScript?",
+        "options": ["Math.round()", "Math.floor()", "Math.ceil()", "Math.random()"],
+        "answer": "Math.round()"
+    },
+    {
+        "id": 18,
+        "category": "HTML",
+        "question": "Which HTML tag is used for the largest heading?",
+        "options": ["<h6>", "<heading>", "<h1>", "<head>"],
+        "answer": "<h1>"
+    },
+    {
+        "id": 19,
+        "category": "CSS",
+        "question": "Which CSS property controls the text size?",
+        "options": ["font-style", "text-size", "font-size", "text-style"],
+        "answer": "font-size"
+    },
+    {
+        "id": 20,
+        "category": "CSS",
+        "question": "How do you insert a comment in a CSS file?",
+        "options": ["// this is a comment", "/* this is a comment */", "<!-- this is a comment -->", "# this is a comment"],
+        "answer": "/* this is a comment */"
+    },
+    {
+        "id": 21,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a table?",
+        "options": ["<table>", "<tab>", "<tbl>", "<tb>"],
+        "answer": "<table>"
+    },
+    {
+        "id": 22,
+        "category": "HTML",
+        "question": "Which of the following is not a valid HTML tag?",
+        "options": ["<div>", "<span>", "<section>", "<bodyy>"],
+        "answer": "<bodyy>"
+    },
+    {
+        "id": 23,
+        "category": "CSS",
+        "question": "Which CSS property is used to change the text color?",
+        "options": ["color", "text-color", "font-color", "background-color"],
+        "answer": "color"
+    },
+    {
+        "id": 24,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a list item?",
+        "options": ["<li>", "<ul>", "<ol>", "<item>"],
+        "answer": "<li>"
+    },
+    {
+        "id": 25,
+        "category": "JavaScript",
+        "question": "Which JavaScript keyword is used to declare a variable?",
+        "options": ["var", "let", "const", "All of the above"],
+        "answer": "All of the above"
+    },
+    {
+        "id": 26,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a paragraph?",
+        "options": ["<p>", "<para>", "<paragraph>", "<pg>"],
+        "answer": "<p>"
+    },
+    {
+        "id": 27,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the spacing between lines of text?",
+        "options": ["line-height", "letter-spacing", "word-spacing", "text-spacing"],
+        "answer": "line-height"
+    },
+    {
+        "id": 28,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define an unordered list?",
+        "options": ["<ul>", "<ol>", "<li>", "<list>"],
+        "answer": "<ul>"
+    },
+    {
+        "id": 29,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to write into the browser console?",
+        "options": ["console.log()", "window.log()", "print()", "log.console()"],
+        "answer": "console.log()"
+    },
+    {
+        "id": 30,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a form?",
+        "options": ["<form>", "<input>", "<fieldset>", "<submit>"],
+        "answer": "<form>"
+    },
+    {
+        "id": 31,
+        "category": "CSS",
+        "question": "Which CSS property is used to change the font of an element?",
+        "options": ["font-family", "font-style", "font-weight", "font-size"],
+        "answer": "font-family"
+    },
+    {
+        "id": 32,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define emphasized text?",
+        "options": ["<em>", "<i>", "<strong>", "<b>"],
+        "answer": "<em>"
+    },
+    {
+        "id": 33,
+        "category": "JavaScript",
+        "question": "Which JavaScript operator is used to assign a value to a variable?",
+        "options": ["=", "==", "===", ":"],
+        "answer": "="
+    },
+    {
+        "id": 34,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a line break?",
+        "options": ["<br>", "<lb>", "<break>", "<newline>"],
+        "answer": "<br>"
+    },
+    {
+        "id": 35,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the width of an element?",
+        "options": ["width", "height", "size", "max-width"],
+        "answer": "width"
+    },
+    {
+        "id": 36,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a checkbox?",
+        "options": ["<input type='checkbox'>", "<checkbox>", "<check>", "<input type='check'>"],
+        "answer": "<input type='checkbox'>"
+    },
+    {
+        "id": 37,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to select an element by its ID?",
+        "options": ["getElementById()", "getElementByClass()", "getElementByTag()", "querySelector()"],
+        "answer": "getElementById()"
+    },
+    {
+        "id": 38,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a dropdown list?",
+        "options": ["<select>", "<dropdown>", "<list>", "<option>"],
+        "answer": "<select>"
+    },
+    {
+        "id": 39,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the left margin of an element?",
+        "options": ["margin-left", "padding-left", "left-margin", "margin"],
+        "answer": "margin-left"
+    },
+    {
+        "id": 40,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a footer for a document or section?",
+        "options": ["<footer>", "<bottom>", "<section>", "<foot>"],
+        "answer": "<footer>"
+    },
+    {
+        "id": 41,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to remove the last element from an array?",
+        "options": ["pop()", "push()", "shift()", "splice()"],
+        "answer": "pop()"
+    },
+    {
+        "id": 42,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a navigation link?",
+        "options": ["<nav>", "<navigation>", "<link>", "<menu>"],
+        "answer": "<nav>"
+    },
+    {
+        "id": 43,
+        "category": "CSS",
+        "question": "Which CSS property is used to make text italic?",
+        "options": ["font-style", "font-weight", "font-variant", "text-style"],
+        "answer": "font-style"
+    },
+    {
+        "id": 44,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a block of preformatted text?",
+        "options": ["<pre>", "<code>", "<format>", "<text>"],
+        "answer": "<pre>"
+    },
+    {
+        "id": 45,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to join two or more arrays?",
+        "options": ["concat()", "join()", "merge()", "combine()"],
+        "answer": "concat()"
+    },
+    {
+        "id": 46,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a button?",
+        "options": ["<button>", "<input type='button'>", "<btn>", "<input type='submit'>"],
+        "answer": "<button>"
+    },
+    {
+        "id": 47,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the transparency of an element?",
+        "options": ["opacity", "visibility", "transparent", "alpha"],
+        "answer": "opacity"
+    },
+    {
+        "id": 48,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a caption for a table?",
+        "options": ["<caption>", "<table-caption>", "<title>", "<head>"],
+        "answer": "<caption>"
+    },
+    {
+        "id": 49,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to convert a string to lowercase?",
+        "options": ["toLowerCase()", "toLower()", "lowerCase()", "convertLower()"],
+        "answer": "toLowerCase()"
+    },
+    {
+        "id": 50,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a list of options in a dropdown list?",
+        "options": ["<option>", "<select>", "<dropdown>", "<list>"],
+        "answer": "<option>"
+    },
+    {
+        "id": 51,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the space between letters?",
+        "options": ["letter-spacing", "word-spacing", "line-height", "spacing"],
+        "answer": "letter-spacing"
+    },
+    {
+        "id": 52,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a section in a document?",
+        "options": ["<section>", "<div>", "<article>", "<main>"],
+        "answer": "<section>"
+    },
+    {
+        "id": 53,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to add a new element at the end of an array?",
+        "options": ["push()", "pop()", "shift()", "unshift()"],
+        "answer": "push()"
+    },
+    {
+        "id": 54,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a header for a document or section?",
+        "options": ["<header>", "<head>", "<top>", "<section>"],
+        "answer": "<header>"
+    },
+    {
+        "id": 55,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the border of an element?",
+        "options": ["border", "border-width", "border-style", "border-color"],
+        "answer": "border"
+    },
+    {
+        "id": 56,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a horizontal rule?",
+        "options": ["<hr>", "<line>", "<horizontal>", "<rule>"],
+        "answer": "<hr>"
+    },
+    {
+        "id": 57,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to remove the first element from an array?",
+        "options": ["shift()", "pop()", "unshift()", "splice()"],
+        "answer": "shift()"
+    },
+    {
+        "id": 58,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a title for the document?",
+        "options": ["<title>", "<head>", "<header>", "<meta>"],
+        "answer": "<title>"
+    },
+    {
+        "id": 59,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the height of an element?",
+        "options": ["height", "width", "size", "max-height"],
+        "answer": "height"
+    },
+    {
+        "id": 60,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a meta information?",
+        "options": ["<meta>", "<info>", "<data>", "<head>"],
+        "answer": "<meta>"
+    },
+    {
+        "id": 61,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to convert a string to uppercase?",
+        "options": ["toUpperCase()", "toUpper()", "upperCase()", "convertUpper()"],
+        "answer": "toUpperCase()"
+    },
+    {
+        "id": 62,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a blockquote?",
+        "options": ["<blockquote>", "<quote>", "<q>", "<bq>"],
+        "answer": "<blockquote>"
+    },
+    {
+        "id": 63,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the padding of an element?",
+        "options": ["padding", "margin", "border", "spacing"],
+        "answer": "padding"
+    },
+    {
+        "id": 64,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a label for an input element?",
+        "options": ["<label>", "<input-label>", "<caption>", "<tag>"],
+        "answer": "<label>"
+    },
+    {
+        "id": 65,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to find the length of a string?",
+        "options": ["length", "size", "count", "getLength()"],
+        "answer": "length"
+    },
+    {
+        "id": 66,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a fieldset?",
+        "options": ["<fieldset>", "<field>", "<set>", "<group>"],
+        "answer": "<fieldset>"
+    },
+    {
+        "id": 67,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the display of an element?",
+        "options": ["display", "visibility", "show", "block"],
+        "answer": "display"
+    },
+    {
+        "id": 68,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a legend for a fieldset?",
+        "options": ["<legend>", "<caption>", "<label>", "<title>"],
+        "answer": "<legend>"
+    },
+    {
+        "id": 69,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to split a string into an array?",
+        "options": ["split()", "slice()", "splice()", "divide()"],
+        "answer": "split()"
+    },
+    {
+        "id": 70,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a datalist?",
+        "options": ["<datalist>", "<data>", "<list>", "<optionlist>"],
+        "answer": "<datalist>"
+    },
+    {
+        "id": 71,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the overflow of an element?",
+        "options": ["overflow", "display", "visibility", "hidden"],
+        "answer": "overflow"
+    },
+    {
+        "id": 72,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a progress bar?",
+        "options": ["<progress>", "<bar>", "<meter>", "<range>"],
+        "answer": "<progress>"
+    },
+    {
+        "id": 73,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to check if an array includes a certain value?",
+        "options": ["includes()", "contains()", "has()", "find()"],
+        "answer": "includes()"
+    },
+    {
+        "id": 74,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a time?",
+        "options": ["<time>", "<date>", "<datetime>", "<clock>"],
+        "answer": "<time>"
+    },
+    {
+        "id": 75,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the z-index of an element?",
+        "options": ["z-index", "index", "z", "layer"],
+        "answer": "z-index"
+    },
+    {
+        "id": 76,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a figure caption?",
+        "options": ["<figcaption>", "<caption>", "<figure>", "<legend>"],
+        "answer": "<figcaption>"
+    },
+    {
+        "id": 77,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to filter elements in an array?",
+        "options": ["filter()", "find()", "map()", "reduce()"],
+        "answer": "filter()"
+    },
+    {
+        "id": 78,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a main content?",
+        "options": ["<main>", "<content>", "<body>", "<section>"],
+        "answer": "<main>"
+    },
+    {
+        "id": 79,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the float of an element?",
+        "options": ["float", "position", "align", "display"],
+        "answer": "float"
+    },
+    {
+        "id": 80,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a summary for details?",
+        "options": ["<summary>", "<details>", "<caption>", "<info>"],
+        "answer": "<summary>"
+    },
+    {
+        "id": 81,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to execute a function after a specified time?",
+        "options": ["setTimeout()", "setInterval()", "delay()", "wait()"],
+        "answer": "setTimeout()"
+    },
+    {
+        "id": 82,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a contact information?",
+        "options": ["<address>", "<contact>", "<info>", "<details>"],
+        "answer": "<address>"
+    },
+    {
+        "id": 83,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the position of an element?",
+        "options": ["position", "float", "align", "display"],
+        "answer": "position"
+    },
+    {
+        "id": 84,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a ruby annotation?",
+        "options": ["<ruby>", "<annotation>", "<rb>", "<rt>"],
+        "answer": "<ruby>"
+    },
+    {
+        "id": 85,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to repeat a block of code while a condition is true?",
+        "options": ["while", "for", "do-while", "repeat"],
+        "answer": "while"
+    },
+    {
+        "id": 86,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a script?",
+        "options": ["<script>", "<js>", "<javascript>", "<code>"],
+        "answer": "<script>"
+    },
+    {
+        "id": 87,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the visibility of an element?",
+        "options": ["visibility", "display", "show", "hidden"],
+        "answer": "visibility"
+    },
+    {
+        "id": 88,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a small text?",
+        "options": ["<small>", "<tiny>", "<min>", "<sm>"],
+        "answer": "<small>"
+    },
+    {
+        "id": 89,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to find the index of an element in an array?",
+        "options": ["indexOf()", "findIndex()", "search()", "find()"],
+        "answer": "indexOf()"
+    },
+    {
+        "id": 90,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a keyboard input?",
+        "options": ["<kbd>", "<key>", "<input>", "<keyboard>"],
+        "answer": "<kbd>"
+    },
+    {
+        "id": 91,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the background image of an element?",
+        "options": ["background-image", "background", "image", "bg-image"],
+        "answer": "background-image"
+    },
+    {
+        "id": 92,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a variable?",
+        "options": ["<var>", "<variable>", "<v>", "<val>"],
+        "answer": "<var>"
+    },
+    {
+        "id": 93,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to sort the elements of an array?",
+        "options": ["sort()", "order()", "arrange()", "sequence()"],
+        "answer": "sort()"
+    },
+    {
+        "id": 94,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a sample output?",
+        "options": ["<samp>", "<output>", "<sample>", "<result>"],
+        "answer": "<samp>"
+    },
+    {
+        "id": 95,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the font weight?",
+        "options": ["font-weight", "font-style", "font-family", "font-size"],
+        "answer": "font-weight"
+    },
+    {
+        "id": 96,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a deleted text?",
+        "options": ["<del>", "<delete>", "<remove>", "<strike>"],
+        "answer": "<del>"
+    },
+    {
+        "id": 97,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to reverse the elements of an array?",
+        "options": ["reverse()", "invert()", "flip()", "turn()"],
+        "answer": "reverse()"
+    },
+    {
+        "id": 98,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a marked text?",
+        "options": ["<mark>", "<highlight>", "<em>", "<strong>"],
+        "answer": "<mark>"
+    },
+    {
+        "id": 99,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the maximum width of an element?",
+        "options": ["max-width", "width", "min-width", "size"],
+        "answer": "max-width"
+    },
+    {
+        "id": 100,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a subscript text?",
+        "options": ["<sub>", "<sup>", "<small>", "<subscript>"],
+        "answer": "<sub>"
+    },
+    {
+        "id": 101,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to remove elements from an array?",
+        "options": ["splice()", "slice()", "remove()", "delete()"],
+        "answer": "splice()"
+    },
+    {
+        "id": 102,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a superscript text?",
+        "options": ["<sup>", "<sub>", "<super>", "<superscript>"],
+        "answer": "<sup>"
+    },
+    {
+        "id": 103,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the minimum height of an element?",
+        "options": ["min-height", "height", "max-height", "size"],
+        "answer": "min-height"
+    },
+    {
+        "id": 104,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a code snippet?",
+        "options": ["<code>", "<pre>", "<snippet>", "<script>"],
+        "answer": "<code>"
+    },
+    {
+        "id": 105,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to map each element of an array to a new array?",
+        "options": ["map()", "forEach()", "filter()", "reduce()"],
+        "answer": "map()"
+    },
+    {
+        "id": 106,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a strong importance?",
+        "options": ["<strong>", "<b>", "<em>", "<important>"],
+        "answer": "<strong>"
+    },
+    {
+        "id": 107,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the border radius of an element?",
+        "options": ["border-radius", "border", "radius", "corner"],
+        "answer": "border-radius"
+    },
+    {
+        "id": 108,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a list description?",
+        "options": ["<dd>", "<dt>", "<li>", "<desc>"],
+        "answer": "<dd>"
+    },
+    {
+        "id": 109,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to reduce an array to a single value?",
+        "options": ["reduce()", "map()", "filter()", "concat()"],
+        "answer": "reduce()"
+    },
+    {
+        "id": 110,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a list term?",
+        "options": ["<dt>", "<dd>", "<li>", "<term>"],
+        "answer": "<dt>"
+    },
+    {
+        "id": 111,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the shadow of an element?",
+        "options": ["box-shadow", "shadow", "text-shadow", "outline"],
+        "answer": "box-shadow"
+    },
+    {
+        "id": 112,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a description list?",
+        "options": ["<dl>", "<list>", "<ul>", "<ol>"],
+        "answer": "<dl>"
+    },
+    {
+        "id": 113,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to find the first element that satisfies a condition?",
+        "options": ["find()", "filter()", "map()", "reduce()"],
+        "answer": "find()"
+    },
+    {
+        "id": 114,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a navigation list?",
+        "options": ["<nav>", "<ul>", "<ol>", "<menu>"],
+        "answer": "<nav>"
+    },
+    {
+        "id": 115,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the outline of an element?",
+        "options": ["outline", "border", "stroke", "line"],
+        "answer": "outline"
+    },
+    {
+        "id": 116,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a meter?",
+        "options": ["<meter>", "<progress>", "<bar>", "<range>"],
+        "answer": "<meter>"
+    },
+    {
+        "id": 117,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to check if all elements in an array pass a test?",
+        "options": ["every()", "some()", "all()", "filter()"],
+        "answer": "every()"
+    },
+    {
+        "id": 118,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a template?",
+        "options": ["<template>", "<temp>", "<script>", "<tpl>"],
+        "answer": "<template>"
+    },
+    {
+        "id": 119,
+        "category": "CSS",
+        "question": "Which CSS property is used to set the cursor type?",
+        "options": ["cursor", "pointer", "mouse", "type"],
+        "answer": "cursor"
+    },
+    {
+        "id": 120,
+        "category": "HTML",
+        "question": "Which HTML tag is used to define a base URL?",
+        "options": ["<base>", "<url>", "<link>", "<head>"],
+        "answer": "<base>"
+    },
+    {
+        "id": 121,
+        "category": "JavaScript",
+        "question": "Which JavaScript method is used to check if at least one element in an array passes a test?",
+        "options": ["some()", "every()", "any()", "filter()"],
+        "answer": "some()"
+    }
+]
